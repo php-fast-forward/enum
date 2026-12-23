@@ -73,12 +73,18 @@ enum SortDirection implements ReversibleInterface
     }
 
     /**
+     * Descending order maps PHP_INT_MIN to PHP_INT_MAX because its opposite cannot fit in an integer.
+     *
      * @param int $result
      *
      * @return int
      */
     public function applyToComparisonResult(int $result): int
     {
+        if (self::Descending === $this && \PHP_INT_MIN === $result) {
+            return \PHP_INT_MAX;
+        }
+
         return $result * $this->factor();
     }
 }
