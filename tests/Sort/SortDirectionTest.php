@@ -56,9 +56,16 @@ final class SortDirectionTest extends TestCase
         self::assertTrue(SortDirection::Descending->isDescending());
         self::assertSame(1, SortDirection::Ascending->factor());
         self::assertSame(-1, SortDirection::Descending->factor());
-        self::assertSame(5, SortDirection::Ascending->applyToComparisonResult(5));
-        self::assertSame(-5, SortDirection::Descending->applyToComparisonResult(5));
-        self::assertSame(7, SortDirection::Descending->applyToComparisonResult(-7));
+        foreach ([
+            \PHP_INT_MIN => \PHP_INT_MAX,
+            -7 => 7,
+            0 => 0,
+            5 => -5,
+            \PHP_INT_MAX => -\PHP_INT_MAX,
+        ] as $result => $descending) {
+            self::assertSame($result, SortDirection::Ascending->applyToComparisonResult($result));
+            self::assertSame($descending, SortDirection::Descending->applyToComparisonResult($result));
+        }
         self::assertInstanceOf(ReversibleInterface::class, SortDirection::Ascending);
     }
 
