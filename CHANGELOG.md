@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.7] - 2026-12-23
+
+### Fixed
+
+- Allow the project automation workflow to read repository contents during checkout. ([#31](https://github.com/php-fast-forward/enum/pull/31))
+
 ## [0.2.6] - 2026-11-25
 
 ### Changed
@@ -100,6 +106,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update DevTools workflow wrappers so changelog releases and wiki-triggered test validation receive the permissions and triggers required by the shared automation (#3).
 
 
+[0.2.7]: https://github.com/php-fast-forward/enum/compare/v0.2.6...v0.2.7
 [0.2.6]: https://github.com/php-fast-forward/enum/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/php-fast-forward/enum/compare/v0.2.3...v0.2.5
 [0.2.4]: https://github.com/php-fast-forward/enum/compare/v0.2.3...v0.2.4
