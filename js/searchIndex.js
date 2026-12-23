@@ -1048,7 +1048,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\FastForward\\Enum\\Sort\\SortDirection\u003A\u003AapplyToComparisonResult\u0028\u0029",
             "name": "applyToComparisonResult",
-            "summary": "",
+            "summary": "Descending\u0020order\u0020maps\u0020PHP_INT_MIN\u0020to\u0020PHP_INT_MAX\u0020because\u0020its\u0020opposite\u0020cannot\u0020fit\u0020in\u0020an\u0020integer.",
             "url": "classes/FastForward-Enum-Sort-SortDirection.html#method_applyToComparisonResult"
         },                {
             "fqsen": "\\FastForward\\Enum\\Sort\\SortDirection\u003A\u003AAscending",
