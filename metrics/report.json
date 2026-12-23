@@ -3612,7 +3612,7 @@
         "authors": {
             "GitHub": {
                 "nbFiles": 74,
-                "commits": 27,
+                "commits": 28,
                 "additions": 4896,
                 "removes": 62
             },
@@ -4102,7 +4102,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Calendar\/MonthTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Calendar\\MonthTest",
                 "assertions": "8",
-                "time": "0.025385"
+                "time": "0.021872"
             },
             "FastForward\\Enum\\Tests\\Calendar\\QuarterTest": {
                 "nbExternals": 2,
@@ -4113,7 +4113,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Calendar\/QuarterTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Calendar\\QuarterTest",
                 "assertions": "8",
-                "time": "0.002166"
+                "time": "0.001872"
             },
             "FastForward\\Enum\\Tests\\Calendar\\SemesterTest": {
                 "nbExternals": 2,
@@ -4124,7 +4124,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Calendar\/SemesterTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Calendar\\SemesterTest",
                 "assertions": "10",
-                "time": "0.002198"
+                "time": "0.001894"
             },
             "FastForward\\Enum\\Tests\\Calendar\\WeekdayTest": {
                 "nbExternals": 2,
@@ -4135,7 +4135,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Calendar\/WeekdayTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Calendar\\WeekdayTest",
                 "assertions": "5",
-                "time": "0.001740"
+                "time": "0.001458"
             },
             "FastForward\\Enum\\Tests\\Common\\PriorityTest": {
                 "nbExternals": 2,
@@ -4146,7 +4146,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Common\/PriorityTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Common\\PriorityTest",
                 "assertions": "5",
-                "time": "0.001349"
+                "time": "0.001151"
             },
             "FastForward\\Enum\\Tests\\Common\\SeverityTest": {
                 "nbExternals": 2,
@@ -4157,7 +4157,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Common\/SeverityTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Common\\SeverityTest",
                 "assertions": "5",
-                "time": "0.001315"
+                "time": "0.001191"
             },
             "FastForward\\Enum\\Tests\\Comparison\\ComparisonOperatorTest": {
                 "nbExternals": 2,
@@ -4168,7 +4168,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Comparison\/ComparisonOperatorTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Comparison\\ComparisonOperatorTest",
                 "assertions": "23",
-                "time": "0.004554"
+                "time": "0.003897"
             },
             "FastForward\\Enum\\Tests\\ConsumerSkillTest": {
                 "nbExternals": 2,
@@ -4179,7 +4179,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/ConsumerSkillTest.php",
                 "classname": "FastForward\\Enum\\Tests\\ConsumerSkillTest",
                 "assertions": "2",
-                "time": "0.074122"
+                "time": "0.065780"
             },
             "FastForward\\Enum\\Tests\\Container\\ServiceLifetimeTest": {
                 "nbExternals": 2,
@@ -4190,7 +4190,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Container\/ServiceLifetimeTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Container\\ServiceLifetimeTest",
                 "assertions": "5",
-                "time": "0.002023"
+                "time": "0.001850"
             },
             "FastForward\\Enum\\Tests\\DateTime\\IntervalUnitTest": {
                 "nbExternals": 2,
@@ -4201,7 +4201,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/DateTime\/IntervalUnitTest.php",
                 "classname": "FastForward\\Enum\\Tests\\DateTime\\IntervalUnitTest",
                 "assertions": "11",
-                "time": "0.001800"
+                "time": "0.001567"
             },
             "FastForward\\Enum\\Tests\\Event\\DispatchModeTest": {
                 "nbExternals": 2,
@@ -4212,7 +4212,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Event\/DispatchModeTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Event\\DispatchModeTest",
                 "assertions": "7",
-                "time": "0.001442"
+                "time": "0.001215"
             },
             "FastForward\\Enum\\Tests\\Helper\\EnumHelperTest": {
                 "nbExternals": 2,
@@ -4223,7 +4223,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Helper\/EnumHelperTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Helper\\EnumHelperTest",
                 "assertions": "30",
-                "time": "0.004683"
+                "time": "0.003878"
             },
             "FastForward\\Enum\\Tests\\Http\\SchemeTest": {
                 "nbExternals": 2,
@@ -4234,7 +4234,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Http\/SchemeTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Http\\SchemeTest",
                 "assertions": "7",
-                "time": "0.001709"
+                "time": "0.001495"
             },
             "FastForward\\Enum\\Tests\\Logger\\LogLevelTest": {
                 "nbExternals": 2,
@@ -4245,7 +4245,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Logger\/LogLevelTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Logger\\LogLevelTest",
                 "assertions": "5",
-                "time": "0.001469"
+                "time": "0.001228"
             },
             "FastForward\\Enum\\Tests\\Outcome\\ResultTest": {
                 "nbExternals": 1,
@@ -4255,7 +4255,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Outcome\/ResultTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Outcome\\ResultTest",
                 "assertions": "5",
-                "time": "0.001030"
+                "time": "0.000857"
             },
             "FastForward\\Enum\\Tests\\Pipeline\\FailureModeTest": {
                 "nbExternals": 2,
@@ -4266,7 +4266,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Pipeline\/FailureModeTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Pipeline\\FailureModeTest",
                 "assertions": "5",
-                "time": "0.001369"
+                "time": "0.001132"
             },
             "FastForward\\Enum\\Tests\\Process\\SignalBehaviorTest": {
                 "nbExternals": 2,
@@ -4277,7 +4277,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Process\/SignalBehaviorTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Process\\SignalBehaviorTest",
                 "assertions": "7",
-                "time": "0.001375"
+                "time": "0.001123"
             },
             "FastForward\\Enum\\Tests\\Runtime\\EnvironmentTest": {
                 "nbExternals": 2,
@@ -4288,7 +4288,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Runtime\/EnvironmentTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Runtime\\EnvironmentTest",
                 "assertions": "6",
-                "time": "0.001638"
+                "time": "0.001304"
             },
             "FastForward\\Enum\\Tests\\Sort\\ComparisonResultTest": {
                 "nbExternals": 2,
@@ -4299,7 +4299,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Sort\/ComparisonResultTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Sort\\ComparisonResultTest",
                 "assertions": "20",
-                "time": "0.002124"
+                "time": "0.001695"
             },
             "FastForward\\Enum\\Tests\\Sort\\SortDirectionTest": {
                 "nbExternals": 4,
@@ -4312,7 +4312,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Sort\/SortDirectionTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Sort\\SortDirectionTest",
                 "assertions": "38",
-                "time": "0.008586"
+                "time": "0.002341"
             },
             "FastForward\\Enum\\Tests\\StateMachine\\HasTransitionsTest": {
                 "nbExternals": 3,
@@ -4324,7 +4324,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/StateMachine\/HasTransitionsTest.php",
                 "classname": "FastForward\\Enum\\Tests\\StateMachine\\HasTransitionsTest",
                 "assertions": "15",
-                "time": "0.003519"
+                "time": "0.001986"
             },
             "FastForward\\Enum\\Tests\\Trait\\EnumTraitTest": {
                 "nbExternals": 3,
@@ -4336,7 +4336,7 @@
                 "filename": "\/home\/runner\/work\/enum\/enum\/tests\/Trait\/EnumTraitTest.php",
                 "classname": "FastForward\\Enum\\Tests\\Trait\\EnumTraitTest",
                 "assertions": "17",
-                "time": "0.002690"
+                "time": "0.001513"
             }
         },
         "nbSuites": 22,
