@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <title>PhpMetrics report</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="css/milligram.min.css?v=2.11.0">
-    <link rel="stylesheet" href="css/style.css?v=2.11.0">
-    <link rel="stylesheet" href="css/roboto.css?v=2.11.0">
-    <link rel="stylesheet" href="css/normalize.css?v=2.11.0">
-    <link rel="stylesheet" href="css/material-icons.css?v=2.11.0">
+    <link rel="stylesheet" href="css/milligram.min.css?v=2.12.0">
+    <link rel="stylesheet" href="css/style.css?v=2.12.0">
+    <link rel="stylesheet" href="css/roboto.css?v=2.12.0">
+    <link rel="stylesheet" href="css/normalize.css?v=2.12.0">
+    <link rel="stylesheet" href="css/material-icons.css?v=2.12.0">
 </head>
 <body>
 
@@ -49,7 +49,7 @@
 <div class="page">
     <div class="content content-first">
         <div class="report-details">
-            Created at 2026-11-25 03:24:23        , with PHPMetrics 2.11.0 (<a href="https://twitter.com/Halleck45">Jean-François Lépine</a>).
+            Created at 2026-12-23 21:40:41        , with PHPMetrics 2.12.0 (<a href="https://twitter.com/Halleck45">Jean-François Lépine</a>).
         </div>
 
         
@@ -236,18 +236,18 @@
 </div>
 </div>
 
-<script src="js/functions.js?v=2.11.0"></script>
+<script src="js/functions.js?v=2.12.0"></script>
 <script src="js/d3.v3.js"></script>
 <script src="js/d3.hexbin.v0.js"></script>
-<script src="js/sort-table.min.js?v=2.11.0"></script>
-<script src="js/graph-maintainability.js?v=2.11.0"></script>
-<script src="js/graph-licenses.js?v=2.11.0"></script>
-<script src="js/FileSaver.min.js?v=2.11.0"></script>
+<script src="js/sort-table.min.js?v=2.12.0"></script>
+<script src="js/graph-maintainability.js?v=2.12.0"></script>
+<script src="js/graph-licenses.js?v=2.12.0"></script>
+<script src="js/FileSaver.min.js?v=2.12.0"></script>
 
-<script src="js/clusterize.min.js?v=2.11.0"></script>
-<link rel="stylesheet" href="css/clusterize.css?v=2.11.0">
+<script src="js/clusterize.min.js?v=2.12.0"></script>
+<link rel="stylesheet" href="css/clusterize.css?v=2.12.0">
 
-<script src="classes.js?v=2.11.0"></script>
+<script src="classes.js?v=2.12.0"></script>
 
 <script>
     var accessibilityEnabled = false;
@@ -262,10 +262,11 @@
 
     var relations = [
     {
-        "name": "FastForward\\Enum\\Tests\\Outcome",
+        "name": "FastForward\\Enum\\Tests\\Helper",
         "size": 3000,
         "relations": [
-            "PHPUnit\\Framework"
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Helper"
         ]
     },
     {
@@ -274,15 +275,22 @@
         "relations": []
     },
     {
-        "name": "FastForward\\Enum\\Tests\\Event",
+        "name": "FastForward\\Enum\\Helper",
         "size": 3000,
         "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Event"
+            "global"
         ]
     },
     {
-        "name": "FastForward\\Enum\\Event",
+        "name": "FastForward\\Enum\\Tests",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "Symfony\\Component\\Process"
+        ]
+    },
+    {
+        "name": "Symfony\\Component\\Process",
         "size": 3000,
         "relations": []
     },
@@ -300,6 +308,32 @@
         "relations": []
     },
     {
+        "name": "FastForward\\Enum\\Tests\\DateTime",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\DateTime"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\DateTime",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Event",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Event"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Event",
+        "size": 3000,
+        "relations": []
+    },
+    {
         "name": "FastForward\\Enum\\Tests\\Calendar",
         "size": 3000,
         "relations": [
@@ -309,45 +343,6 @@
     },
     {
         "name": "FastForward\\Enum\\Calendar",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Process",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Process"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Process",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Common",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Common"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Common",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Pipeline",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Pipeline"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Pipeline",
         "size": 3000,
         "relations": []
     },
@@ -365,103 +360,15 @@
         "relations": []
     },
     {
-        "name": "FastForward\\Enum\\Tests\\Logger",
+        "name": "FastForward\\Enum\\Tests\\Process",
         "size": 3000,
         "relations": [
             "PHPUnit\\Framework",
-            "FastForward\\Enum\\Logger"
+            "FastForward\\Enum\\Process"
         ]
     },
     {
-        "name": "FastForward\\Enum\\Logger",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Http",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Http"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Http",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Runtime",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Runtime"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Runtime",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Helper",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Helper"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Helper",
-        "size": 3000,
-        "relations": [
-            "global"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\Comparison",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Comparison"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Comparison",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\DateTime",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\DateTime"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\DateTime",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "FastForward\\Enum\\Tests\\StateMachine",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "FastForward\\Enum\\Tests\\Support"
-        ]
-    },
-    {
-        "name": "FastForward\\Enum\\Tests",
-        "size": 3000,
-        "relations": [
-            "PHPUnit\\Framework",
-            "Symfony\\Component\\Process"
-        ]
-    },
-    {
-        "name": "Symfony\\Component\\Process",
+        "name": "FastForward\\Enum\\Process",
         "size": 3000,
         "relations": []
     },
@@ -479,7 +386,100 @@
         "relations": []
     },
     {
-        "name": "FastForward\\Enum",
+        "name": "FastForward\\Enum\\Tests\\Runtime",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Runtime"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Runtime",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Comparison",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Comparison"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Comparison",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Http",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Http"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Http",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Common",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Common"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Common",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Logger",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Logger"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Logger",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\StateMachine",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Tests\\Support"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Pipeline",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework",
+            "FastForward\\Enum\\Pipeline"
+        ]
+    },
+    {
+        "name": "FastForward\\Enum\\Pipeline",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "FastForward\\Enum\\Tests\\Outcome",
+        "size": 3000,
+        "relations": [
+            "PHPUnit\\Framework"
+        ]
+    },
+    {
+        "name": "global",
         "size": 3000,
         "relations": []
     },
@@ -491,16 +491,16 @@
         ]
     },
     {
-        "name": "global",
-        "size": 3000,
-        "relations": []
-    },
-    {
         "name": "FastForward\\Enum\\StateMachine",
         "size": 3000,
         "relations": [
             "global"
         ]
+    },
+    {
+        "name": "FastForward\\Enum",
+        "size": 3000,
+        "relations": []
     }
 ];
 

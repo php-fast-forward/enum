@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <title>PhpMetrics report</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="css/milligram.min.css?v=2.11.0">
-    <link rel="stylesheet" href="css/style.css?v=2.11.0">
-    <link rel="stylesheet" href="css/roboto.css?v=2.11.0">
-    <link rel="stylesheet" href="css/normalize.css?v=2.11.0">
-    <link rel="stylesheet" href="css/material-icons.css?v=2.11.0">
+    <link rel="stylesheet" href="css/milligram.min.css?v=2.12.0">
+    <link rel="stylesheet" href="css/style.css?v=2.12.0">
+    <link rel="stylesheet" href="css/roboto.css?v=2.12.0">
+    <link rel="stylesheet" href="css/normalize.css?v=2.12.0">
+    <link rel="stylesheet" href="css/material-icons.css?v=2.12.0">
 </head>
 <body>
 
@@ -49,7 +49,7 @@
 <div class="page">
     <div class="content content-first">
         <div class="report-details">
-            Created at 2026-11-25 03:24:23        , with PHPMetrics 2.11.0 (<a href="https://twitter.com/Halleck45">Jean-François Lépine</a>).
+            Created at 2026-12-23 21:40:41        , with PHPMetrics 2.12.0 (<a href="https://twitter.com/Halleck45">Jean-François Lépine</a>).
         </div>
 
         
@@ -236,18 +236,18 @@
 </div>
 </div>
 
-<script src="js/functions.js?v=2.11.0"></script>
+<script src="js/functions.js?v=2.12.0"></script>
 <script src="js/d3.v3.js"></script>
 <script src="js/d3.hexbin.v0.js"></script>
-<script src="js/sort-table.min.js?v=2.11.0"></script>
-<script src="js/graph-maintainability.js?v=2.11.0"></script>
-<script src="js/graph-licenses.js?v=2.11.0"></script>
-<script src="js/FileSaver.min.js?v=2.11.0"></script>
+<script src="js/sort-table.min.js?v=2.12.0"></script>
+<script src="js/graph-maintainability.js?v=2.12.0"></script>
+<script src="js/graph-licenses.js?v=2.12.0"></script>
+<script src="js/FileSaver.min.js?v=2.12.0"></script>
 
-<script src="js/clusterize.min.js?v=2.11.0"></script>
-<link rel="stylesheet" href="css/clusterize.css?v=2.11.0">
+<script src="js/clusterize.min.js?v=2.12.0"></script>
+<link rel="stylesheet" href="css/clusterize.css?v=2.12.0">
 
-<script src="classes.js?v=2.11.0"></script>
+<script src="classes.js?v=2.12.0"></script>
 
 <script>
     var accessibilityEnabled = false;
@@ -262,10 +262,11 @@
 
     var relations = [
     {
-        "name": "\\FastForward\\Enum\\Tests\\Outcome\\ResultTest",
+        "name": "\\FastForward\\Enum\\Tests\\Helper\\EnumHelperTest",
         "size": 3000,
         "relations": [
-            "\\PHPUnit\\Framework\\TestCase"
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
         ]
     },
     {
@@ -274,15 +275,20 @@
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Tests\\Event\\DispatchModeTest",
+        "name": "\\FastForward\\Enum\\Helper\\EnumHelper",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\ConsumerSkillTest",
         "size": 3000,
         "relations": [
             "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Event\\DispatchMode"
+            "\\Symfony\\Component\\Process\\Process"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Event\\DispatchMode",
+        "name": "\\Symfony\\Component\\Process\\Process",
         "size": 3000,
         "relations": []
     },
@@ -300,6 +306,32 @@
         "relations": []
     },
     {
+        "name": "\\FastForward\\Enum\\Tests\\DateTime\\IntervalUnitTest",
+        "size": 3000,
+        "relations": [
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\DateTime\\IntervalUnit"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\DateTime\\IntervalUnit",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Event\\DispatchModeTest",
+        "size": 3000,
+        "relations": [
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Event\\DispatchMode"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Event\\DispatchMode",
+        "size": 3000,
+        "relations": []
+    },
+    {
         "name": "\\FastForward\\Enum\\Tests\\Calendar\\QuarterTest",
         "size": 3000,
         "relations": [
@@ -309,19 +341,6 @@
     },
     {
         "name": "\\FastForward\\Enum\\Calendar\\Quarter",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Calendar\\MonthTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Calendar\\Month"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Calendar\\Month",
         "size": 3000,
         "relations": []
     },
@@ -352,54 +371,15 @@
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Tests\\Process\\SignalBehaviorTest",
+        "name": "\\FastForward\\Enum\\Tests\\Calendar\\MonthTest",
         "size": 3000,
         "relations": [
             "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Process\\SignalBehavior"
+            "\\FastForward\\Enum\\Calendar\\Month"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Process\\SignalBehavior",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Common\\PriorityTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Common\\Priority"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Common\\Priority",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Common\\SeverityTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Common\\Severity"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Common\\Severity",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Pipeline\\FailureModeTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Pipeline\\FailureMode"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Pipeline\\FailureMode",
+        "name": "\\FastForward\\Enum\\Calendar\\Month",
         "size": 3000,
         "relations": []
     },
@@ -423,116 +403,15 @@
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Tests\\Logger\\LogLevelTest",
+        "name": "\\FastForward\\Enum\\Tests\\Process\\SignalBehaviorTest",
         "size": 3000,
         "relations": [
             "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Logger\\LogLevel"
+            "\\FastForward\\Enum\\Process\\SignalBehavior"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Logger\\LogLevel",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Http\\SchemeTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Http\\Scheme"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Http\\Scheme",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Runtime\\EnvironmentTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Runtime\\Environment"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Runtime\\Environment",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Helper\\EnumHelperTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Helper\\EnumHelper",
-        "size": 3000,
-        "relations": [
-            "\\enumClass",
-            "\\UnitEnum",
-            "\\ValueError"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Comparison\\ComparisonOperatorTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Comparison\\ComparisonOperator"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Comparison\\ComparisonOperator",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\DateTime\\IntervalUnitTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\DateTime\\IntervalUnit"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\DateTime\\IntervalUnit",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\StateMachine\\HasTransitionsTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\FastForward\\Enum\\Tests\\Support\\ArticleWorkflow",
-            "\\FastForward\\Enum\\Tests\\Support\\InferredWorkflow"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Support\\ArticleWorkflow",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\Support\\InferredWorkflow",
-        "size": 3000,
-        "relations": []
-    },
-    {
-        "name": "\\FastForward\\Enum\\Tests\\ConsumerSkillTest",
-        "size": 3000,
-        "relations": [
-            "\\PHPUnit\\Framework\\TestCase",
-            "\\Symfony\\Component\\Process\\Process"
-        ]
-    },
-    {
-        "name": "\\Symfony\\Component\\Process\\Process",
+        "name": "\\FastForward\\Enum\\Process\\SignalBehavior",
         "size": 3000,
         "relations": []
     },
@@ -575,60 +454,120 @@
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasOptions",
+        "name": "\\FastForward\\Enum\\Tests\\Runtime\\EnvironmentTest",
         "size": 3000,
         "relations": [
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Runtime\\Environment"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\Comparable",
+        "name": "\\FastForward\\Enum\\Runtime\\Environment",
         "size": 3000,
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasDescription",
+        "name": "\\FastForward\\Enum\\Tests\\Comparison\\ComparisonOperatorTest",
+        "size": 3000,
+        "relations": [
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Comparison\\ComparisonOperator"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Comparison\\ComparisonOperator",
         "size": 3000,
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasNames",
+        "name": "\\FastForward\\Enum\\Tests\\Http\\SchemeTest",
         "size": 3000,
         "relations": [
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Http\\Scheme"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasValueMap",
-        "size": 3000,
-        "relations": [
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
-        ]
-    },
-    {
-        "name": "\\FastForward\\Enum\\Trait\\HasLabel",
+        "name": "\\FastForward\\Enum\\Http\\Scheme",
         "size": 3000,
         "relations": []
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasValues",
+        "name": "\\FastForward\\Enum\\Tests\\Common\\SeverityTest",
         "size": 3000,
         "relations": [
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Common\\Severity"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasNameLookup",
+        "name": "\\FastForward\\Enum\\Common\\Severity",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Common\\PriorityTest",
         "size": 3000,
         "relations": [
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Common\\Priority"
         ]
     },
     {
-        "name": "\\FastForward\\Enum\\Trait\\HasNameMap",
+        "name": "\\FastForward\\Enum\\Common\\Priority",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Logger\\LogLevelTest",
         "size": 3000,
         "relations": [
-            "\\FastForward\\Enum\\Helper\\EnumHelper"
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Logger\\LogLevel"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Logger\\LogLevel",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\StateMachine\\HasTransitionsTest",
+        "size": 3000,
+        "relations": [
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Tests\\Support\\ArticleWorkflow",
+            "\\FastForward\\Enum\\Tests\\Support\\InferredWorkflow"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Support\\ArticleWorkflow",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Support\\InferredWorkflow",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Pipeline\\FailureModeTest",
+        "size": 3000,
+        "relations": [
+            "\\PHPUnit\\Framework\\TestCase",
+            "\\FastForward\\Enum\\Pipeline\\FailureMode"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Pipeline\\FailureMode",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Tests\\Outcome\\ResultTest",
+        "size": 3000,
+        "relations": [
+            "\\PHPUnit\\Framework\\TestCase"
         ]
     },
     {
@@ -645,6 +584,63 @@
         "name": "\\ValueError",
         "size": 3000,
         "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\Comparable",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasValueMap",
+        "size": 3000,
+        "relations": [
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasNameLookup",
+        "size": 3000,
+        "relations": [
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasNames",
+        "size": 3000,
+        "relations": [
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasOptions",
+        "size": 3000,
+        "relations": [
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasValues",
+        "size": 3000,
+        "relations": [
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
+        ]
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasDescription",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasLabel",
+        "size": 3000,
+        "relations": []
+    },
+    {
+        "name": "\\FastForward\\Enum\\Trait\\HasNameMap",
+        "size": 3000,
+        "relations": [
+            "\\FastForward\\Enum\\Helper\\EnumHelper"
+        ]
     },
     {
         "name": "\\FastForward\\Enum\\StateMachine\\InvalidTransitionException",
