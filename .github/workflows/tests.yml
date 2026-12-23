@@ -29,6 +29,6 @@ jobs:
   tests:
     uses: php-fast-forward/dev-tools/.github/workflows/tests.yml@main
     with:
-      max-outdated: ${{ inputs.max-outdated || -1 }}
+      max-outdated: ${{ format('{0}', inputs.max-outdated) || '-1' }}
       publish-required-statuses: ${{ inputs.publish-required-statuses || false }}
     secrets: inherit

@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Allow the project automation workflow to read repository contents during checkout. ([#31](https://github.com/php-fast-forward/enum/pull/31))
 - Keep descending comparisons of PHP_INT_MIN within the integer range by returning PHP_INT_MAX. ([#28](https://github.com/php-fast-forward/enum/pull/28), [#26](https://github.com/php-fast-forward/enum/issues/26))
+- Honor an explicit zero outdated-package limit in manual test runs. ([#29](https://github.com/php-fast-forward/enum/pull/29), [#27](https://github.com/php-fast-forward/enum/issues/27))
 
 ## [0.2.6] - 2026-11-25
 
