@@ -47,7 +47,7 @@ cpx --skip-local fast-forward/changelog check --since=origin/main --no-interacti
 
 Use `./vendor/bin/dev-tools wiki` only when wiki output or wiki-related docs need to be regenerated.
 
-Changelog commands require PHP 8.5+ independently of this library's PHP baseline.
+Changelog commands require PHP `^8.3`, matching this library's PHP baseline.
 Read `.agents/skills/fast-forward-changelog/SKILL.md` and [CONTRIBUTING.md](CONTRIBUTING.md)
 before adding a unique `.changelog/*.md` fragment. Preserve published history;
 the reviewed version PR consolidates fragments into `CHANGELOG.md`.

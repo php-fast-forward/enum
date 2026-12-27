@@ -1,7 +1,7 @@
 # Contributing
 
 Add one unique `.changelog/*.md` fragment for each observable change. With
-PHP 8.5+ and CPX, inspect `help add`, then create and validate the note:
+PHP `^8.3` and CPX, inspect `help add`, then create and validate the note:
 
 ```sh
 cpx --skip-local fast-forward/changelog add "Describe the observable change." --category=fixed --no-interaction
