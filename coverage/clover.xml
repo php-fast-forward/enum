@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1798465639">
-  <project timestamp="1798465639" name="Clover Coverage">
+<coverage generated="1798481493">
+  <project timestamp="1798481493" name="Clover Coverage">
     <package name="FastForward\Enum\Calendar">
       <file name="/home/runner/work/enum/enum/src/Calendar/Month.php">
         <class name="FastForward\Enum\Calendar\Month" namespace="FastForward\Enum\Calendar">
